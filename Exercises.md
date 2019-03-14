@@ -6,7 +6,7 @@ Import csv to dataframe
 
 Make a ggplot time series chart from the data
 
-### Exercise 2
+### Exercise 2 - Make a scatterplot from a datacart download
 
 Make a datacart
 
@@ -16,11 +16,11 @@ Import csv to dataframe
 
 Make a ggplot scatterplot 
 
-### Exercise 3
+### Exercise 3 - Import data into R using api and SPARQL query
 
 Import data to R using a SPARQL query and either SPARQL library or httr
 
-### Exercise 4
+### Exercise 4 - Write a SPARQL query and get that data into R, then do something with it
 
 Write a sparql query
 
