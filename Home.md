@@ -3,6 +3,7 @@
 Training will be held over 2 days in Edinburgh:
 
 27th March 2019 - 12:30 - 16:30
+
 10th April 2019 - 09:00 - 13:00
 
 Attendees (~12) are predominantly government analysts with interest and experience using R
