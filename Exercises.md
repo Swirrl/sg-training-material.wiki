@@ -1,8 +1,10 @@
 ### Exercise 1 - Make a simple chart from csv download
 
+Download a set of indicator data as csv
+
 Import csv to dataframe
 
-Make a ggplot time series chart from CSV data
+Make a ggplot time series chart from the data
 
 ### Exercise 2
 
@@ -16,13 +18,13 @@ Make a ggplot scatterplot
 
 ### Exercise 3
 
-Import data to R using a SPARQL query
+Import data to R using a SPARQL query and either SPARQL library or httr
 
 ### Exercise 4
 
 Write a sparql query
 
-Use this to grab the data into R
+Get the results of the sparql query into R
 
 Calculate the number of primary schools per head of population per LA
 
