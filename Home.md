@@ -34,6 +34,8 @@ Using the results of a SPARQL query in R
 
 ### Day 2 - 10th April 2019 - 09:00 - 13:00
 
+(Flexible depending on how day 1 goes)
+
 Recap
 
 Equipment checks
