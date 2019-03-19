@@ -24,8 +24,7 @@ Tour of statistics.gov.scot
 
 Downloading csv files and getting them into R
 
-EXERCISE 1: Make a time-series chart from csv data downloaded from statistics.gov.scot
-
+EXERCISE 1: Make a time-series chart from csv data downloaded from statistics.gov.scotRequired resourc
 Using the data cart, and getting the results into R
 
 EXERCISE 2: Make a scatterplot using 2 datasets downloaded from the data cart in statistics.gov.scot
