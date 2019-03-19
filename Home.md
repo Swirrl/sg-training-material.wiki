@@ -23,18 +23,21 @@ Learning objectives
 Tour of statistics.gov.scot
 
 Downloading csv files and getting them into R
+EXERCISE 1: Make a time-series chart from csv data downloaded from statistics.gov.scot
 
 Using the data cart, and getting the results into R
+EXERCISE 2: Make a scatterplot using 2 datasets downloaded from the data cart in statistics.gov.scot
 
 Principles of Linked Data
 
 SPARQL
 
 Using the results of a SPARQL query in R
+EXERCISE 3: Using SPARQL to query data in statistics.gov.scot, and analyse the data in R
 
 ### Day 2 - 10th April 2019 - 09:00 - 13:00
 
-(Flexible depending on how day 1 goes)
+(We will adapt the plan for day depending on how day 1 goes)
 
 Recap
 
@@ -44,11 +47,13 @@ Learning objectives
 
 More complex SPARQL queries
 
-Choropleths
+Choropleths in R
+EXERCISE 1: Make a choropleth in R using data from statistics.gov.scot
 
-Shiny
+Shiny - interactive tools and visualisations
+EXERCISE 2: Make an interactive visualisation in Shiny, using postcode and datazeone lookups to get SIMD data for a postcode
 
-Postcode to DZ lookup and SIMD generator
+
 
 
 
