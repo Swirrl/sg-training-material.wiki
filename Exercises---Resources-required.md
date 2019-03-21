@@ -14,6 +14,7 @@
  - leaflet
  - shiny
 4. Create a new project in RStudio called `sg-training-r-project.Rproj'
+5. Create a new folder in the project folder called `data`
 
 ## Exercise 1
 
