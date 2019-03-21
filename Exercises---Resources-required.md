@@ -5,7 +5,7 @@
 ### Steps
 
 1. Start RStudio
-2. Check the version of R: `type version into the console`
+2. Check the version of R: `version` in console
 3. Install relevant packages (this should already be done)
  - ggplot2
  - tidyr
@@ -13,7 +13,7 @@
  - httr
  - leaflet
  - shiny
-4. Create a new project in RStudio called `sg-training.Rproj'
+4. Create a new project in RStudio called `sg-training-r-project.Rproj'
 
 ## Exercise 1
 
