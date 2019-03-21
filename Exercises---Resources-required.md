@@ -27,7 +27,25 @@ R_Script: sg-training-exercise-1.R
 1. Navigate to the dataset Population estimates
 2. Lock the dimensions to Age = All, Sex = All, Measure Type = Count
 3. Download the slice as a csv
-4. Save it into your project folder
+4. Save it into the data folder in your project
+5. Open in excel and delete the top 8 rows
+(Notice the shape of the data - a column for each year)
+6. Save the csv file
+7. Go to RStudio and create a new R script file
+8. Save it as `sg-training-exercise-1.R`
+9. Put the focus / curser in the source panel for the script just saved
+10. `population <- read.csv("data/exercise_1_data.csv",stringsAsFactors = F)
+11. Press `cmd` + `enter` (or `ctrl` and `enter` for Windows)
+12. `population` should have appeared in the Environment tab. Click this to view the dataframe in the source pane
+13. Click the drop down next to `population` in the Environment tab
+14. `library(tidyr)`
+15. `population_tidy <- population %>%
+                    gather("year","value",3:9)`
+16. Click `population_tidy` in the environment tab
+17. `population_tidy$year <- substr(population_tidy$year,2,6)`
+18. 
+
+
 
 
 
