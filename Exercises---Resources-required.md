@@ -43,7 +43,11 @@ R_Script: sg-training-exercise-1.R
                     gather("year","value",3:9)`
 16. Click `population_tidy` in the environment tab
 17. `population_tidy$year <- substr(population_tidy$year,2,6)`
-18. 
+18. `population_tidy_scotland <- population_tidy[which(population_tidy$Reference.Area == 'Scotland'),]`
+19. `library(ggplot2)`
+20. `population_chart <- ggplot(population_tidy_scotland, aes(x=year, y=value, group = Reference.Area)) + 
+                    geom_line()`
+21. `population_chart`
 
 
 
