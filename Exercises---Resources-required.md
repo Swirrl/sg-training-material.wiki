@@ -145,6 +145,17 @@ WHERE {
   ?area rdfs:label ?areaname ;
   	 <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>                                                                                                                     
 }"`
+25. Use the sparql library to run the query and fetch the results into a list:
+`qd <- SPARQL(endpoint,query)`
+26. Extract the results from the list as a dataframe
+`df <- qd$results`
+27. View the dataframe `df` in the source pane
+SUCCESS!
+28. We can now make a simple bar chart of this data
+'alcochart <- ggplot(df,x=areaname) +
+               geom_bar(stat='identity')
+alcochart`
+
 
 
 
