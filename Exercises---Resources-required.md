@@ -97,15 +97,29 @@ First thing we're going to do is build our SPARQL query
 4. Lock dimensions to get to a spreadsheet view
 5. Click on an observation
 6. Click the API tab
-7. The URI is the subject of these triples. Paste the URI into the sparql console in place of the ?s and run
-8. Now paste the URI for the ratio in as the predicate of the same line (replacing ?o)
-9. Go back to api tab, and look at the URI
-10. Remove the URI from the subject, and replace it with a variable ?obs
-11. 
+7. The URI towards the top of the page is the `subject` of these triples. Paste the URI into the sparql console in place of the ?s and run query
+_this is the same information as what's in the API tab_
+8. Now copy the ratio uri from the api tab in as the `predicate` of the same line (replacing ?p) and run query
+_see how the only thing returned is the value of the observation from before_
+_but we don't want 1 value, we want all values for a particular dataset_
+_to do this, we need to remove that observation URI_
+9. Remove the URI from the subject, and replace it with a variable - `?obs` - and run query
+_see that we get back a load of observation URIs for a range of datasets, along with their values_
+_we now want to filter this down. We do this using the pattern matching we saw earlier_
+10. First we'll get the dataset that we want. On the API tab copy the URI for the dataset
+11. Paste this into the sparql console on a new line (ending the previous line with a semi colon)
+12. Then back on the API tab, copy the uri for the alcohol dataset, and paste this into the current line in the sparql console as the `object`
+13. Go back to the api tab, and copy the URI for `Reference Area`
+14. In the sparql console, paste this URI into a new line (not forgetting the semi-colon on the previous line)
+15. Now we don't want to restrict the query to a particular area - we want to show all areas so we insert a variable for the object - `?area`
+_we can now systematically build up the query limiting the results using URIs in objects, or getting all matching values by using variables_
+16. repeating steps 10 to 12 to restrict the results by value, and steps 13-15 to get all results 
+17. Time period - restrict to 2016/17
+_We now have a set of results with an area URI and a value. To get the area code (or name) we need to get the label from that triple_
+18. Back in the  query console, we put a full stop at the end of the line, and start a new one.
+19. Then we need a new triple pattern to get the label for the area URI. Add ?area rdfs:label ?areaname and run the query
+20. Finally - we select on the columns we're interested in change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value`
 
-
-
-Now we use this information to build the sparql query. As a demonstration we'll use this information to get the value we see here in the sparql query
 
 
 # Day 2
