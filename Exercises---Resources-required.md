@@ -88,6 +88,26 @@ Objective: Make a scatterplot using 2 datasets downloaded from the data cart on 
 
 Objective: Use SPARQL to query data from statistics.gov.scot, and analyse the data in R
 
+1. Open 2 browser tabs - one to statistics.gov.scot and one to statistics.gov.scot/sparql
+2. Run the sparql query - see all the information that gets returned
+
+First thing we're going to do is build our SPARQL query
+
+3. Find the alcohol-related discharge dataset
+4. Lock dimensions to get to a spreadsheet view
+5. Click on an observation
+6. Click the API tab
+7. The URI is the subject of these triples. Paste the URI into the sparql console in place of the ?s and run
+8. Now paste the URI for the ratio in as the predicate of the same line (replacing ?o)
+9. Go back to api tab, and look at the URI
+10. Remove the URI from the subject, and replace it with a variable ?obs
+11. 
+
+
+
+Now we use this information to build the sparql query. As a demonstration we'll use this information to get the value we see here in the sparql query
+
+
 # Day 2
 
 ## Exercise 1
