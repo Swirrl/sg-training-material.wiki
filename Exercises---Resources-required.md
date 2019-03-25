@@ -59,6 +59,31 @@ R_Script: sg-training-exercise-1.R
 
 Objective: Make a scatterplot using 2 datasets downloaded from the data cart on statistics.gov.scot
 
+1. Go to atlas, and scroll down to Council areas
+2. Click the button that says add to data cart
+3. Click on Aberdeen City
+4. Show the key facts
+5. Click on the value of population in aberdeen city
+6. Unlock Aberdeen City, and the year to show a spreadsheet view
+7. Click the dropdown in the column header next to 2017, and select add to cart
+8. Go back to the atlas, aberdeen city and change the Key Facts to Housing
+9. Click the value for Number of dwellings
+10. remove the lock for Aberdeen City and the Year
+11. Click the dropdown next to 2017 and select add to cart
+12. Click Data Cart in the top right corner - check data
+13. Click save cart, note the url
+14. Click csv to download the data from the cart to your project folder
+15. Create a new script in RStudio
+16. library(tidyverse)
+17. housing_pop <- read.csv("data/exercise_2_data_1.csv", stringsAsFactors = F)
+18. housing_pop_tidy <- housing_pop %>%
+                rename(population = 3) %>%
+                rename(dwellings = 4) %>%
+                select(2:4)
+19. scatterplot <-ggplot(housing_pop_tidy, aes(x=population, y = dwellings)) +
+                geom_point()
+20. scatterplot
+
 ## Exercise 3
 
 Objective: Use SPARQL to query data from statistics.gov.scot, and analyse the data in R
