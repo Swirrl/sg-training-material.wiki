@@ -152,9 +152,9 @@ WHERE {
 27. View the dataframe `df` in the source pane
 SUCCESS!
 28. We can now make a simple bar chart of this data
-'alcochart <- ggplot(df,x=areaname) +
-               geom_bar(stat='identity')
-alcochart`
+`alcochart <- ggplot(df, aes(x=areaname, y=value) +
+               geom_bar(stat='identity')`
+`alcochart`
 
 
 
