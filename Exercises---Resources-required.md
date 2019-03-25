@@ -118,7 +118,14 @@ _we can now systematically build up the query limiting the results using URIs in
 _We now have a set of results with an area URI and a value. To get the area code (or name) we need to get the label from that triple_
 18. Back in the  query console, we put a full stop at the end of the line, and start a new one.
 19. Then we need a new triple pattern to get the label for the area URI. Add ?area rdfs:label ?areaname and run the query
-20. Finally - we select on the columns we're interested in change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value`
+20. We also need to limit the area type to council areas. add the line ` <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>` 
+20. Finally - we select on the columns we're interested in change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value` and run query
+SUCCESS!
+_We can now use this query in R_
+21. Launch a new R Script file
+22. add the sparql library `library(SPARQL)`
+23. Create a variable to hold the url of the endpoint `endpoint <- "http://statistics.gov.scot/sparql"`
+24. Create a variable to hold the query string `
 
 
 
