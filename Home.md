@@ -33,9 +33,11 @@ Principles of Linked Data
 
 SPARQL
 
+EXERCISE 3: Building a SPARQL query
+
 Using the results of a SPARQL query in R
 
-EXERCISE 3: Using SPARQL to query data in statistics.gov.scot, and analyse the data in R
+EXERCISE 4: Using SPARQL to query data in statistics.gov.scot, and analyse the data in R
 
 ### Day 2 - 10th April 2019 - 09:00 - 13:00
 
