@@ -1,7 +1,8 @@
 Objective - we're going to use the SPARQL query that we wrote earlier to get data automatically into R
 
-## We can now use this query in R
-1. Create a new R Script file called `exercise_3_1.R`
+## In RStudio
+
+1. Create a new R Script file called `exercise_4_1.R`
 2. Type: `library(SPARQL)` - add the sparql library
 3. Type: `endpoint <- "http://statistics.gov.scot/sparql"` - create a variable to hold the url of the endpoint 
 4. Type: `query <- ""`
