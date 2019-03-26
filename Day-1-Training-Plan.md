@@ -16,7 +16,7 @@ Agenda:
 | Exercise 1 - downloading a csv file and getting it into R (We do) | 13:20 - 13:35 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
 | Exercise 1 - downloading a csv file and getting it into R (You do) | 13:35 - 13:50 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
 | Break | 13:50 - 14:00 | Tea & Biscuits |
-| Data cart demonstration | 14:00 - 14:10 | [statistics.gov.scot](http://statistics.gov.scot) |
+| Data carts | 14:00 - 14:10 | [statistics.gov.scot](http://statistics.gov.scot) |
 | Exercise 2 - using the data cart to get two datasets into R (I do) | 14:10 -14:20 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
 | Exercise 2 - using the data cart to get two datasets into R (We do) | 14:20 -14:35 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
 | Exercise 2 - using the data cart to get two datasets into R (You do) | 14:35 -14:50 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
