@@ -20,13 +20,13 @@ Agenda:
 | Exercise 2 - using the data cart to get two datasets into R (I do) | 14:10 -14:20 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
 | Exercise 2 - using the data cart to get two datasets into R (We do) | 14:20 -14:35 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
 | Exercise 2 - using the data cart to get two datasets into R (You do) | 14:35 -14:50 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Exercise-2:-Use-the-datacart-to-download-2-datasets-as-csv,-import-to-R,-and-make-a-scatterplot) |
-| Principles of Linked Data | 14:50 - 15:10 | Slides x:y |
-| Break | 15:10 - 15:20 | Tea & Biscuits |
-| How to SPARQL ✨ | 15:20 - 15:40 | Slides p:q |
-| Exercise 3 - building a SPARQL query (I do) | 15:40 - 15:50 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
-| Exercise 3 - building a SPARQL query (We do) | 15:50 - 16:05 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
-| Exercise 3 - building a SPARQL query (You do) | 16:05 - 16:20 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
-| Exercise 4 - using a SPARQL query in R (I do) | 16:05 - 16:15 | [Exercise 4](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4:-Using-a-SPARQL-query-to-get-data-straight-into-R) |
+| Principles of Linked Data | 14:50 - 15:05 | Slides x:y |
+| Break | 15:05 - 15:15 | Tea & Biscuits |
+| How to SPARQL ✨ | 15:15 - 15:30 | Slides p:q |
+| Exercise 3 - building a SPARQL query (I do) | 15:30 - 15:40 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
+| Exercise 3 - building a SPARQL query (We do) | 15:40 - 15:55 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
+| Exercise 3 - building a SPARQL query (You do) | 15:55 - 16:10 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Writing-a-SPARQL-query) |
+| Exercise 4 - using a SPARQL query in R (I do) | 16:10 - 16:15 | [Exercise 4](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4:-Using-a-SPARQL-query-to-get-data-straight-into-R) |
 | Exercise 4 - using a SPARQL query in R (We do) | 16:15 - 16:25 | [Exercise 4](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4:-Using-a-SPARQL-query-to-get-data-straight-into-R) |
 | Wrap up and homework (!) | 16:25 - 16:30 | Slide z |
 
