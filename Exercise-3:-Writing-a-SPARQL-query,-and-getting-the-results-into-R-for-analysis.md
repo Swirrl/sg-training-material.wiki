@@ -26,6 +26,7 @@ _we now want to filter this down to get the dataset that we want, for the areas 
 Our query should look like this:
 
 `PREFIX dcat: <http://www.w3.org/ns/dcat#>`
+
 `PREFIX dcterms: <http://purl.org/dc/terms/>`
 
 `PREFIX owl: <http://www.w3.org/2002/07/owl#>`
@@ -44,7 +45,6 @@ Our query should look like this:
 
 `PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`
 
-``
 `SELECT *`
 
 `WHERE {`
