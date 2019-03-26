@@ -16,14 +16,15 @@ First thing we're going to do then is build our SPARQL query, and to do this, we
 _see how the only thing returned is the value of the observation from before_
 _but we don't want 1 value, we want all values for a particular dataset_
 _to do this, we need to remove that observation URI_
-9. Remove the URI from the subject, and replace it with a variable - `?obs` - and run query
+9. Change the `?o` variable to something more meaningful - `?value`
+10. Remove the URI from the subject, and replace it with a variable - `?obs` - and run query
 _see that we get back a load of observation URIs for a range of datasets, along with their values_
 _we now want to filter this down to get the dataset that we want, for the areas we're interested in. We do this using the pattern matching we saw earlier_
-10. First we'll get the dataset that we want. On the API tab copy the URI for the dataset
-11. Paste this into the sparql console on a new line (ending the previous line with a semi colon)
-12. Then back on the API tab, copy the uri for the alcohol dataset, and paste this into the current line in the sparql console as the `object`
+11. First we'll get the dataset that we want. On the API tab copy the URI for the dataset
+12. Paste this into the sparql console on a new line (ending the previous line with a semi colon)
+13. Then back on the API tab, copy the uri for the alcohol dataset, and paste this into the current line in the sparql console as the `object`
 
-Our query should look like this:
+At this point, our query should look like this:
 
 `PREFIX dcat: <http://www.w3.org/ns/dcat#>`
 
@@ -55,23 +56,24 @@ Our query should look like this:
 
 `}`
 
-13. Go back to the api tab, and copy the URI for `Reference Area`
-14. In the sparql console, paste this URI into a new line (not forgetting the semi-colon on the previous line)
-15. Now we don't want to restrict the query to a particular area - we want to show all areas so we insert a variable for the object - `?area`
+14. Go back to the api tab, and copy the URI for `Reference Area`
+15. In the sparql console, paste this URI into a new line (not forgetting the semi-colon on the previous line)
+16. Now we don't want to restrict the query to a particular area - we want to show all areas so we insert a variable for the object - `?area`
 _we can now systematically build up the query limiting the results using URIs in objects, or getting all matching values by using variables_
-16. repeating steps 10 to 12 to restrict the results by value, and steps 13-15 to get all results 
-17. Time period - restrict to 2016/17
-_We now have a set of results with an area URI and a value. To get the area code (or name) we need to get the label from that triple_
-18. Back in the  query console, we put a full stop at the end of the line, and start a new one.
-19. Then we need a new triple pattern to get the label for the area URI. Add ?area rdfs:label ?areaname and run the query
-20. We also need to limit the area type to council areas. add the line ` <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>` 
-20. Finally - we select on the columns we're interested in change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value` and run query
+17. repeating steps 10 to 12 to restrict the results by value, and steps 13-15 to get all results 
+18. Reference period - restrict to 2016/17
+_We now have a set of results with an area URI and a value. To get the area code (or name) we need to get the label_
+19. To do this, in the query console, we put a full stop at the end of the line, and start a new one.
+20. Then we need a new triple pattern to get the label for the area URI. Add `?area rdfs:label ?areaname` and run the query
+21. We also need to limit the area type to council areas. add the line ` <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>` 
+22. Finally - we select only the columns we're interested in. Change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value` and run query
 SUCCESS!
-_We can now use this query in R_
-21. Launch a new R Script file
-22. add the sparql library `library(SPARQL)`
-23. Create a variable to hold the url of the endpoint `endpoint <- "http://statistics.gov.scot/sparql"`
-24. Create a variable to hold the query string `query <- "PREFIX dcat: <http://www.w3.org/ns/dcat#>
+
+## We can now use this query in R_
+23. Create a new R Script file called `exercise_3_1.R`
+24. Type: `library(SPARQL)` - add the sparql library
+25. Type: `endpoint <- "http://statistics.gov.scot/sparql"` - create a variable to hold the url of the endpoint 
+26. Type: `query <- "PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX qb: <http://purl.org/linked-data/cube#>
@@ -90,14 +92,11 @@ WHERE {
          <http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> <http://reference.data.gov.uk/id/government-year/2016-2017> .
   ?area rdfs:label ?areaname ;
   	 <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>                                                                                                                     
-}"`
-25. Use the sparql library to run the query and fetch the results into a list:
-`qd <- SPARQL(endpoint,query)`
-26. Extract the results from the list as a dataframe
-`df <- qd$results`
-27. View the dataframe `df` in the source pane
+}"` - Create a variable to hold the SPARQL query string
+25. Type: `qd <- SPARQL(endpoint,query)` - Use the sparql library to run the query and fetch the results into a list
+26. Type: `alcodataframe <- qd$results` - Extract the results from the list as a dataframe
+27. Click the `alcodataframe` object in the environment tab to view the dataframe
 SUCCESS!
-28. We can now make a simple bar chart of this data
-`alcochart <- ggplot(df, aes(x=areaname, y=value) +
-               geom_bar(stat='identity')`
-`alcochart`
+28. Type: `alcochart <- ggplot(df, aes(x=areaname, y=value) +
+               geom_bar(stat='identity')` - We can now make a simple bar chart of this data
+29. Type: `alcochart` - view the chart in the plot viewer
