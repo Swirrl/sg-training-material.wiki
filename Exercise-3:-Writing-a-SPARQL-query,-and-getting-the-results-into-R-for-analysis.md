@@ -69,7 +69,7 @@ _We now have a set of results with an area URI and a value. To get the area code
 22. Finally - we select only the columns we're interested in. Change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value` and run query
 SUCCESS!
 
-## We can now use this query in R_
+## We can now use this query in R
 23. Create a new R Script file called `exercise_3_1.R`
 24. Type: `library(SPARQL)` - add the sparql library
 25. Type: `endpoint <- "http://statistics.gov.scot/sparql"` - create a variable to hold the url of the endpoint 
