@@ -89,3 +89,5 @@ _We now have a set of results with an area URI and a value. To get the area code
 23. We can then change the Results format dropdown to csv, and download the data we've queried as a csv file
 
 24. Keep the query in your sparql console though - we're going to use it in the next exercise to get data automatically into R
+
+Query is also available in this gist: https://gist.github.com/northernjamie/4c2b653fa11242ea36a94bb531c2a701
