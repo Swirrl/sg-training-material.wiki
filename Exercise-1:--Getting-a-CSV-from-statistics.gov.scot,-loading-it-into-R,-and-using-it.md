@@ -4,7 +4,7 @@ Objective: Make a time-series chart from csv data downloaded from statistics.gov
 
 R_Script: sg-training-exercise-1.R
 
-### Steps
+### Steps
 
 1. Navigate to the dataset `Population estimates`
 2. Lock the dimensions to Age = All, Sex = All, Measure Type = Count
