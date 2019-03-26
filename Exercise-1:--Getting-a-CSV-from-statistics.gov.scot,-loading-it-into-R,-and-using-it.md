@@ -16,7 +16,7 @@ R_Script: sg-training-exercise-1.R
 7. Go to RStudio and create a new R script file
 8. Save it as `sg-training-exercise-1.R`
 9. Put the focus / curser in the source panel for the script just saved
-10. Type: `population <- read.csv("data/exercise_1_data.csv",stringsAsFactors = F)
+10. Type: `population <- read.csv("data/exercise_1_data.csv",stringsAsFactors = F)`
 11. Press `cmd` + `enter` (or `ctrl` and `enter` for Windows) - this will run the line of script that the curser is in.`cdm` `shift` and `enter` will run the entire script - beware!
 12. `population` should have appeared in the Environment tab. Click this to view the dataframe in the source pane
 13. Click the drop down next to `population` in the Environment tab - here we can see the fields in the dataframe
