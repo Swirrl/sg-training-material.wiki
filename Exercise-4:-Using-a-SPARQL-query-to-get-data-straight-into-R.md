@@ -38,11 +38,11 @@ Objective - we're going to use the SPARQL query that we wrote earlier to get dat
 
 `         <http://purl.org/linked-data/sdmx/2009/dimension#refArea> ?area ;`
 
-`         <http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> <http://reference.data.gov.uk/id/government-`year/2016-2017> .`
+`         <http://purl.org/linked-data/sdmx/2009/dimension#refPeriod> <http://reference.data.gov.uk/id/government-year/2016-2017> .`
 
 `  ?area rdfs:label ?areaname ;`
 
-`  	 <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-`entity/S12>`        
+`  	 <http://statistics.data.gov.uk/def/statistical-entity#code> <http://statistics.gov.scot/id/statistical-entity/S12>`        
                                                                                          
 `}"`
 
