@@ -12,8 +12,7 @@ First thing we're going to do then is build our SPARQL query, and to do this, we
 5. Click on an observation `Aberdeen City | Ratio : 705`
 6. Click the API tab
 7. The URI towards the top of the page is the `subject` of these triples. Paste the URI into the sparql console in place of the ?s, wrapped in `< >` and run query - this is the same information as what's in the API tab
-8. Now copy the `Ratio` uri from the api tab in as the `predicate` of the same line (replacing ?p) and run query
-_see how the only thing returned is the value of the observation from before_
+8. Now copy the `Ratio` uri from the api tab in as the `predicate` of the same line (replacing ?p) and run query - _see how the only thing returned is the value of the observation from before_
 _but we don't want 1 value, we want all values for a particular dataset_
 _to do this, we need to remove that observation URI_
 9. Change the `?o` variable to something more meaningful - `?value`
