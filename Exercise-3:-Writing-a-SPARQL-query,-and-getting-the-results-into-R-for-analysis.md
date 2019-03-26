@@ -26,8 +26,11 @@ _we now want to filter this down to get the dataset that we want, for the areas 
 Our query should look like this:
 
 `PREFIX dcat: <http://www.w3.org/ns/dcat#>`
+
 `PREFIX dcterms: <http://purl.org/dc/terms/>`
+
 `PREFIX owl: <http://www.w3.org/2002/07/owl#>`
+
 `PREFIX qb: <http://purl.org/linked-data/cube#>`
 `PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
 `PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>`
