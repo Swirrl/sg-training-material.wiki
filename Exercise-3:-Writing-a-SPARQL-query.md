@@ -1,6 +1,6 @@
-Objective: Use SPARQL to query data from statistics.gov.scot, and analyse the data in R
+Objective: Use SPARQL to query data from statistics.gov.scot
 
-## Start with building the sparql query
+## Building the sparql query
 
 1. Open 2 browser tabs - one at `statistics.gov.scot` and one at `statistics.gov.scot/sparql`
 
@@ -86,4 +86,6 @@ _We now have a set of results with an area URI and a value. To get the area code
 
 22. Finally - we select only the columns we're interested in. Change the asterisk in the `SELECT` statement to return the things we want - `?areaname` and `?value` and run query
 
-23. SUCCESS!Keep the query in your console - we're going to use it in the next exercise
+23. We can then change the Results format dropdown to csv, and download the data we've queried as a csv file
+
+24. Keep the query in your sparql console though - we're going to use it in the next exercise to get data automatically into R
