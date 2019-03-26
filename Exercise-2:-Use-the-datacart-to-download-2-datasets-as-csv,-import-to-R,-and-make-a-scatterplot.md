@@ -22,13 +22,14 @@ Objective: Make a scatterplot using 2 datasets downloaded from the data cart on 
 
 15. Create a new script in RStudio and save it as exercise_2_script.R
 16. Type: `library(tidyverse)` this adds the tidyverse, which is a collection of packages designed for data science
-17. Type: `housing_pop <- read.csv("data/exercise_2_data_1.csv", stringsAsFactors = F)` - load in the csv data to a variable
-18. Click the `housing_pop` object in the environment tab to view it in the source
-19. Type: `housing_pop_tidy <- housing_pop %>%
+17. Type: 'library(ggplot2)` - get the charting library
+18. Type: `housing_pop <- read.csv("data/exercise_2_data_1.csv", stringsAsFactors = F)` - load in the csv data to a variable
+19. Click the `housing_pop` object in the environment tab to view it in the source
+20. Type: `housing_pop_clean <- housing_pop %>%
                 rename(population = 3) %>%
                 rename(dwellings = 4) %>%
                 select(2:4)` - uses dplyr from the tidyverse package to rename the columns and select columns 2 to 4 (the area name and the two values)
 
-20. Type: `scatterplot <-ggplot(housing_pop_tidy, aes(x=population, y = dwellings)) +
+21. Type: `scatterplot <-ggplot(housing_pop_clean, aes(x=population, y = dwellings)) +
                 geom_point()` - create the scatterplot variable
-21. Type: `scatterplot` to view the plot in the plot window
+22. Type: `scatterplot` to view the plot in the plot window
