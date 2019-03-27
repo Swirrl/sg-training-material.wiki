@@ -7,10 +7,10 @@ Agenda:
 |   What   |   Time   |   Resource   |
 | ----- | ----- | ----- |
 | Welcome and Introductions | 12:30 - 12:35 | Slides 1 & 2 |
-| Equipment check | 12:35 - 12:40 | Slide 3 |
-| Learning objectives | 12:40 - 12:45 | Slide 4 |
-| Tour of statistics.gov.scot | 12:45 - 13:00 | [statistics.gov.scot](http://statistics.gov.scot) |
-| Quick tour of RStudio | 13:00 - 13:05 | Rstudio |
+| Learning objectives | 12:35 - 12:40 | Slide 4 |
+| Equipment check | 12:40 - 12:45 | Slide 3 |
+| Quick tour of RStudio | 12:45 - 12:50 | Rstudio |
+| Tour of statistics.gov.scot | 12:50 - 13:05 | [statistics.gov.scot](http://statistics.gov.scot) |
 | Exercise 1 - downloading a csv file and getting it into R (I do) | 13:05 - 13:15 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
 | Exercise 1 - downloading a csv file and getting it into R (We do) | 13:15 - 13:30 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
 | Exercise 1 - downloading a csv file and getting it into R (You do) | 13:30 - 13:45 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
