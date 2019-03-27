@@ -10,7 +10,7 @@
 8. Filter the data to only show Scotland data and hospital discharges `alcohol_data_scot_disch <- alcohol_data %>%
                         filter(FeatureCode == "S92000003") %>%
                         filter(Units == "Hospital Discharges")`
-9. View the dataframe `alcohol_data_scot_disch' to make sure it looks how we want it to
+9. View the dataframe `alcohol_data_scot_disch` to make sure it looks right
 10 Type: `alco_chart <- ggplot(alcohol_data_scot_disch, aes(x=DateCode, y = Value, group = FeatureCode)) +
           geom_line(stat="identity")` to create the chart of the data
 11. Type: `alco_chart` to view the data
