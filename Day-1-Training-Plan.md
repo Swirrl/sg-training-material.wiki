@@ -22,8 +22,8 @@ Agenda:
 | Principles of Linked Data | 14:45 - 15:00 | Slides x:y |
 | Break | 15:00 - 15:10 | Tea & Biscuits |
 | Exercise 3 - Getting CSV data from a URL (I do) | 15:10 - 15:20 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Getting-cube-data-straight-from-the-URL) |
-| Exercise 3 - building a SPARQL query (We do) | 15:20 - 15:35 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Getting-cube-data-straight-from-the-URL) |
-| Exercise 3 - building a SPARQL query (You do) | 15:35 - 15:50 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Getting-cube-data-straight-from-the-URL) |
+| Exercise 3 - Getting CSV data from a URL (We do) | 15:20 - 15:35 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Getting-cube-data-straight-from-the-URL) |
+| Exercise 3 - Getting CSV data from a URL (You do) | 15:35 - 15:50 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Exercise-3:-Getting-cube-data-straight-from-the-URL) |
 | How to SPARQL ✨ | 15:50 - 16:05 | Slides p:q |
 | Exercise 4 - Building and using a SPARQL query in R (I do) | 16:05 - 16:10 | [Exercise 4](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4:-Using-a-SPARQL-query-to-get-data-straight-into-R) |
 | Exercise 4 - Building and using a SPARQL query in R (We do) | 16:10 - 16:20 | [Exercise 4](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4:-Using-a-SPARQL-query-to-get-data-straight-into-R) |
