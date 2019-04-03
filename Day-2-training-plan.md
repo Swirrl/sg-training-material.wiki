@@ -12,3 +12,5 @@ Agenda:
 | Show and Tell | 09:20 - 09:35 | Slide 4 |
 | Recap | 09:35 - 09:50 | Slide 5 |
 | SPARQL Revisited | 09:50 - 10:10 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
+| Choropleths | 10:10 - 11:00 | [Exercise 2]() |
+| Shiny | 11:00 - 12:00 |  |
