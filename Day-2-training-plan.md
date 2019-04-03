@@ -1,1 +1,14 @@
-# Day 2 Training Plan
+WHEN: 10th April 2019, 09:00 - 13:00
+
+WHERE: Meeting Room 3.55, The Bayes Centre, 47 Potterrow, Edinburgh EH8 9BT
+
+Agenda:
+
+|   What   |   Time   |   Resource   |
+| ----- | ----- | ----- |
+| Welcome & settling down | 09:00 - 09:10 | Slide 1 |
+| Learning objectives | 09:10 - 09:15 | Slide 2 |
+| Equipment check | 09:15 - 09:20 | Slide 3 |
+| Show and Tell | 09:20 - 09:35 | Slide 4 |
+| Recap | 09:35 - 09:50 | Slide 5 |
+| SPARQL Revisited | 09:50 - 10:10 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
