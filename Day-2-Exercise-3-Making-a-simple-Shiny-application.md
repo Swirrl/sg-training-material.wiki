@@ -30,8 +30,34 @@
 
 and hit `Run App`
 
-8. Now we've got that in place, we'll go to the `server` section, and 
+8. Now we've got that in place, we'll go to the `server` section, and get some data. Inside the curly braces in the server function type:
 
+`recycling_data <– read.csv("recycling_data.csv", stringsAsFactors = F)`
+
+9. Create a variable to hold the time period:
+
+`sel_year <- "2009/2010"`
+
+10. And filter the data frame to get just one year's worth of data, for one measure
+
+`recycling_data_year <- recycling_data %>%
+    filter(Indicator..municipal.waste. == 'Waste Recycled')
+    filter(DateCode == sel_year)`
+
+11. Now we're going to tell shiny what to do with the data. First a title:
+
+`output$yearlabel <- renderText(paste0(sel_year))`
+
+12. Then a chart:
+
+`output$recyclechart <- renderPlot({ggplot(data = recycling_data_year, aes(x = reorder(FeatureCode, Value), y = Value, fill = FeatureCode)) +
+                            geom_bar(stat = 'identity') +
+                            theme_bw() + 
+                            theme(axis.text.x = element_text(angle = 90, hjust = 1))
+  })`
+
+  
+ 
 
 
 
