@@ -22,5 +22,18 @@
 
 6. Now we can click the `Run App` button in the top to view the Shiny App
 
+7. Once that's working, we can fill our Shiny with stuff. The first thing we'll do is sort the ui bit out. There's different ways to do this - I'm going to show one way. First we'll create a tabPanel. In the parentheses, after the navBar title, add a comma, and then:
+
+`tabPanel("Scot Demo",`
+
+`h3("Hello World!")`
+
+and hit `Run App`
+
+8. Now we've got that in place, we'll go to the `server` section, and 
+
+
+
+
 
 
