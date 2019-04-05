@@ -19,5 +19,29 @@ The aim of this exercise is to make a choropleth in RStudio using data from stat
                             filter(DateCode == '2011/2012') %>%
                             filter(FeatureCode != 'S92000003')`  
 
-8. Now get the boundary data from the Open Geography Portal: https://geoportal.statistics.gov.uk/datasets/local-authority-districts-december-2018-boundaries-uk-bgc
+8. Now get the boundary data as a shapefile from the Open Geography Portal: https://geoportal.statistics.gov.uk/datasets/local-authority-districts-december-2018-boundaries-uk-bgc
+
+9. unzip the zip file into your RStudio project (don't create a new folder)
+
+10. Read the boundary file into a new spatial dataframe  `boundary <- readOGR(dsn=getwd(), layer="Local_Authority_Districts_December_2018_Boundaries_UK_BGC")`
+
+11. Transform the boundary data  to WGS84 so it can be displayed on a webmap `boundary <- spTransform(boundary, 
+                         CRS("+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"))`
+
+12. Merge the recycling data with the spatial dataframe `spatial_recycling <- merge(boundary, recycling_data_for_map, by.x = 'lad18cd', by.y = 'FeatureCode', all.x = FALSE)`
+
+13. Define the colour palette for the choropleth `pal <- colorNumeric(palette = 'viridis', domain = spatial_recycling@data$Value)`
+
+14. Create the map with a range of settings: `map <- leaflet(spatial_recycling) %>%
+  setView(lng = -3.5, lat = 57.5, zoom = 6) %>%
+  addProviderTiles('CartoDB.Positron') %>%
+  addPolygons(fillColor = ~pal(Value),
+              popup = ~paste0("<div><h3>",lad18nm,"</h3></div><br/>",Value,"%"),
+              weight = 1.5,
+              fillOpacity = 0.5,
+              opacity = 1,
+              color = "#555555") %>%
+  addLegend(pal = pal, values = ~Value, title = "Municipal Recycling Rates 2011/12 (%)")`
+
+15 View the map: `map`
 
