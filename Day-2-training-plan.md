@@ -12,8 +12,8 @@ Agenda:
 | Show and Tell | 09:20 - 09:35 | Slide 4 |
 | Recap | 09:35 - 09:50 | Slide 5 |
 | SPARQL Revisited | 09:50 - 10:10 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4a:-Writing-a-SPARQL-query) |
-| Choropleths | 10:10 - 11:00 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Day-2-Exercise-3-Making-a-simple-Shiny-application) |
+| Choropleths | 10:10 - 11:00 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Day-2-Exercise-2---Making-a-choropleth) |
 | Break | 11:00 - 11:10 | Tea  / Coffee |
-| Shiny | 11:10 - 11:40 | [Exercise 3]() |
+| Shiny | 11:10 - 11:40 | [Exercise 3](https://github.com/Swirrl/sg-training-material/wiki/Day-2-Exercise-3-Making-a-simple-Shiny-application) |
 | Interactive Shiny | 11:40 - 12:30 | [Exercise 4]() |
 | Choropleth into Shiny (if we have time!) | 12:30 - 13:00 | [Exercise 5]() |
