@@ -56,6 +56,13 @@ and hit `Run App`
                             theme(axis.text.x = element_text(angle = 90, hjust = 1))
   })`
 
+13. So Shiny knows what it's meant to do when it runs, but it doesn't know where to put it. To the `ui` section, and add the following after `h3("Hello World!"),`:
+
+`,
+                          br(),
+                          h2(textOutput("yearlabel")),
+                          plotOutput("recyclechart")`
+
   
  
 
