@@ -43,5 +43,5 @@ The aim of this exercise is to make a choropleth in RStudio using data from stat
               color = "#555555") %>%
   addLegend(pal = pal, values = ~Value, title = "Municipal Recycling Rates 2011/12 (%)")`
 
-15 View the map: `map`
+15. View the map: `map`
 
