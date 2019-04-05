@@ -45,3 +45,7 @@ The aim of this exercise is to make a choropleth in RStudio using data from stat
 
 15. View the map: `map`
 
+16. Save the `recycling_data` dataframe to a csv file for us to use in the next exercise:
+
+`write.csv(recycling_data, file = "recycling_data.csv", row.names = F)`
+
