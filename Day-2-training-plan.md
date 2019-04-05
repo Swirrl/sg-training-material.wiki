@@ -11,8 +11,8 @@ Agenda:
 | Equipment check | 09:15 - 09:20 | Slide 3 |
 | Show and Tell | 09:20 - 09:35 | Slide 4 |
 | Recap | 09:35 - 09:50 | Slide 5 |
-| SPARQL Revisited | 09:50 - 10:10 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-1:--Getting-a-CSV-from-statistics.gov.scot,-loading-it-into-R,-and-using-it) |
-| Choropleths | 10:10 - 11:00 | [Exercise 2]() |
+| SPARQL Revisited | 09:50 - 10:10 | [Exercise 1](https://github.com/Swirrl/sg-training-material/wiki/Exercise-4a:-Writing-a-SPARQL-query) |
+| Choropleths | 10:10 - 11:00 | [Exercise 2](https://github.com/Swirrl/sg-training-material/wiki/Day-2-Exercise-3-Making-a-simple-Shiny-application) |
 | Break | 11:00 - 11:10 | Tea  / Coffee |
 | Shiny | 11:10 - 11:40 | [Exercise 3]() |
 | Interactive Shiny | 11:40 - 12:30 | [Exercise 4]() |
