@@ -8,7 +8,7 @@
 
 `library(dplyr)`
 
-3. To make this a Shiny app, we need to add three sections to the script. The first section is the `ui` section (user interface):
+3. To make this a Shiny app, we need to add three additional sections to the script. The first section is the `ui` section (user interface):
 
 `ui <- navbarPage(title = 'Test')`
 
@@ -30,19 +30,21 @@
 
 and hit `Run App`
 
-8. Now we've got that in place, we'll go to the `server` section, and get some data. Inside the curly braces in the server function type:
+8. Underneath the library loaders, we now want to also load our data:
 
 `recycling_data <– read.csv("recycling_data.csv", stringsAsFactors = F)`
 
-9. Create a variable to hold the time period:
+9. Now we've got the data loading, we'll go to the `server` section, and start to do some stuff with it. Inside the curly braces in the server function type:Create a variable to hold the time period:
 
 `sel_year <- "2009/2010"`
 
 10. And filter the data frame to get just one year's worth of data, for one measure
 
-`recycling_data_year <- recycling_data %>%
-    filter(Indicator..municipal.waste. == 'Waste Recycled')
-    filter(DateCode == sel_year)`
+`recycling_data_year <- recycling_data %>%`
+
+`    filter(Indicator..municipal.waste. == 'Waste Recycled')`
+
+`    filter(DateCode == sel_year)`
 
 11. Now we're going to tell shiny what to do with the data. First a title:
 
@@ -50,18 +52,21 @@ and hit `Run App`
 
 12. Then a chart:
 
-`output$recyclechart <- renderPlot({ggplot(data = recycling_data_year, aes(x = reorder(FeatureCode, Value), y = Value, fill = FeatureCode)) +
-                            geom_bar(stat = 'identity') +
-                            theme_bw() + 
-                            theme(axis.text.x = element_text(angle = 90, hjust = 1))
-  })`
+`output$recyclechart <- renderPlot({ggplot(data = recycling_data_year, aes(x = reorder(FeatureCode, Value), y = Value, fill = FeatureCode)) +`
+
+`                            geom_bar(stat = 'identity') +`
+`                            theme_bw() + `
+`                            theme(axis.text.x = element_text(angle = 90, hjust = 1))`
+`  })`
 
 13. So Shiny knows what it's meant to do when it runs, but it doesn't know where to put it. To the `ui` section, and add the following after `h3("Hello World!"),`:
 
-`,
-                          br(),
-                          h2(textOutput("yearlabel")),
-                          plotOutput("recyclechart")`
+`,`
+
+`                          br(),`
+
+`                          h2(textOutput("yearlabel")),`
+`                          plotOutput("recyclechart")`
 
   
  
