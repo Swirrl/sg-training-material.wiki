@@ -18,5 +18,40 @@
 
 `})`
 
+6. Now inside this listener, we're going to put all the bits we need to update the chart based on what's in the drop down. First update the variable we use to filter the data:
+
+`sel_year <- input$selYear`
+
+7. Now we filter the dataframe again:
+
+`recycling_data_year <- recycling_data %>%`
+
+`    filter(Indicator..municipal.waste. == 'Waste Recycled') %>%`
+
+`    filter(FeatureCode != 'S92000003') %>%`
+
+`    filter(DateCode == sel_year)`
+
+8. Push the year back to the title:
+
+`output$yearlabel <- renderText(sel_year)`
+
+9. And draw the chart again:
+
+`output$recyclechart <- renderPlot({ggplot(data = recycling_data_year, aes(x = reorder(FeatureCode, Value), y = Value, fill = FeatureCode)) +`
+
+`    geom_bar(stat = 'identity') +`
+
+`    theme_bw() +`
+
+`    theme(axis.text.x = element_text(angle = 90, hjust = 1))`
+
+`})`
+
+10. Now we can run the app, and see what happens.
+
+
+
+
 
 
