@@ -50,6 +50,23 @@
 
 10. Now we can run the app, and see what happens.
 
+11. All good, except we've had to hardcode the years into the dropdown - it would be better is we could populate that from the data. To do this, we need to load the available dates into a variable. Underneath the line where we load the data from csv, we first sort the dataframe:
+
+`yearChoices <- recycling_data[order(recycling_data$DateCode),]`
+
+12. Then we get the unique values from the `DateCode` field:
+
+`yearChoices <- unique(yearChoices$DateCode)`
+
+13. Finally we need to update the `choices` in the `selectInput` in the `UI` section:
+
+`selectInput("selYear", "Choose a year:", choices = yearChoices, selected = "2009/2010"),`
+
+14. Try it with the indicator name (time permitting)
+
+
+
+
 
 
 
